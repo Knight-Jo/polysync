@@ -1,0 +1,37 @@
+[package]
+name = "polysync"
+version = "0.1.0"
+edition = "2021"
+
+[[bin]]
+name = "polysync-server"
+path = "src/bin/server/main.rs"
+
+[[bin]]
+name = "polysync-client"
+path = "src/bin/client/main.rs"
+
+[dependencies]
+tokio = { version = "1", features = ["full"] }
+tokio-rustls = "0.26"
+rustls = { version = "0.23", default-features = false, features = ["tls12", "ring"] }
+rustls-pemfile = "2"
+rcgen = "0.13"
+x509-cert = "0.2"
+axum = "0.7"
+serde = { version = "1", features = ["derive"] }
+serde_json = "1"
+toml = "0.8"
+rusqlite = { version = "0.31", features = ["bundled"] }
+sha2 = "0.10"
+hex = "0.4"
+tracing = "0.1"
+tracing-subscriber = "0.3"
+clap = { version = "4", features = ["derive"] }
+notify = { version = "6", features = ["macos_kqueue"] }
+anyhow = "1"
+thiserror = "1"
+walkdir = "2"
+
+[dev-dependencies]
+tempfile = "3"

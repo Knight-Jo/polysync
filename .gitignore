@@ -1,0 +1,29 @@
+# Rust build artifacts
+target/
+
+# Generated TLS certificates and keys
+*.crt
+*.key
+*.pem
+
+# SQLite databases
+*.db
+*.db-shm
+*.db-wal
+
+# IDE
+.idea/
+.vscode/
+*.iml
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Claude Code local settings
+.claude/settings.local.json
+
+# Editor
+*~
+*.swp
+*.swo
